@@ -1,4 +1,4 @@
-<h1 align="center">🚗 Cars</h1>
+<h1 align="center">🚗 Carros</h1>
 
 <p align="center">
   A página inicial de um site de compra e venda de carros, com animações de entrada feitas só com CSS.
