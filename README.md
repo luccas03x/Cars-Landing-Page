@@ -5,18 +5,18 @@
 </p>
 
 <p align="center">
-  <a href="https://luccas03x.github.io/Car-Website/"><strong>Acessar o site »</strong></a>
+  <a href="https://luccas03x.github.io/Cars-Landing-Page/"><strong>Acessar o site »</strong></a>
 </p>
 
 <p align="center">
-  <img alt="Prévia do site: o menu no topo, o texto de apresentação à esquerda e um carro azul à direita, na frente de losangos" src="./readme/banner.jpg" width="100%">
+  <img alt="Prévia do site: o menu no topo, o texto de apresentação à esquerda e um carro azul à direita no computador, e a versão para celular" src="./readme/banner.jpg" width="100%">
 </p>
 
 ## 📌 Sobre
 
 Essa é uma landing page feita só com HTML e CSS, sem nenhuma linha de JavaScript. Fiz ela em 2024, com base no vídeo [**How To Make A Website Using HTML & CSS**](https://www.youtube.com/watch?v=O6mSoDVnmBY), do canal **Codehal**.
 
-A **Cars** é uma empresa fictícia, e os botões e links são só demonstrativos. A página também serve de ponto de partida para outros sites: trocando os textos, a imagem e a cor, dá para apresentar qualquer produto.
+A **Carros** é uma empresa fictícia, e os botões e links são só demonstrativos. A página também serve de ponto de partida para outros sites: trocando os textos, a imagem e a cor, dá para apresentar qualquer produto.
 
 ## ✨ Funcionalidades
 
@@ -24,6 +24,7 @@ A **Cars** é uma empresa fictícia, e os botões e links são só demonstrativo
 - Carro que cresce e desliza até parar na frente do losango
 - Losangos azuis que formam o fundo da página
 - Efeitos ao passar o mouse no menu, no botão e nas redes sociais
+- Layout responsivo: no tablet e no celular, o carro vai para baixo do texto
 
 ## 🛠️ Tecnologias
 
@@ -42,6 +43,7 @@ A **Cars** é uma empresa fictícia, e os botões e links são só demonstrativo
 - Juntar `translate`, `scale` e `rotate` num `transform` só
 - Posicionar elementos com `position` e controlar o que fica na frente com `z-index`
 - Alinhar o cabeçalho e o conteúdo com Flexbox
+- Adaptar a página para telas menores com media queries
 
 ## 🙏 Créditos
 

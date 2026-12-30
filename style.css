@@ -289,3 +289,145 @@ body {
         opacity: 1;
     }
  }
+
+/* RESPONSIVO */
+
+/* Notebooks */
+@media (max-width: 1500px) {
+    .home-content {
+        max-width: 500px;
+    }
+
+    .home-content h1 {
+        font-size: 42px;
+    }
+
+    .home-content h3 {
+        font-size: 34px;
+    }
+
+    .home-img {
+        transform: rotate(45deg) scale(.8);
+    }
+
+    .home .rhombus2 {
+        width: 700px;
+        height: 700px;
+    }
+}
+
+@media (max-width: 1250px) {
+    .navbar a {
+        font-size: 16px;
+        margin: 0 12px;
+    }
+
+    .home-content {
+        max-width: 400px;
+    }
+
+    .home-content h1 {
+        font-size: 34px;
+    }
+
+    .home-content h3 {
+        font-size: 28px;
+    }
+
+    .home-content p {
+        font-size: 15px;
+    }
+
+    .home-img {
+        right: -4%;
+        flex-shrink: 0;
+        margin-left: -60px;
+        transform: rotate(45deg) scale(.65);
+    }
+
+    .home .rhombus2 {
+        width: 550px;
+        height: 550px;
+    }
+}
+
+/* Tablets e celulares: o carro vai para baixo do texto */
+@media (max-width: 1100px) {
+    .header {
+        position: absolute;
+        flex-wrap: wrap;
+        padding: 20px 8%;
+    }
+
+    .navbar {
+        order: 3;
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        margin-top: 15px;
+    }
+
+    .navbar a {
+        margin: 0;
+    }
+
+    .social-media a i {
+        color: #1743e3;
+    }
+
+    .home {
+        flex-direction: column;
+        justify-content: flex-start;
+        height: auto;
+        min-height: 100vh;
+        padding: 150px 8% 0;
+    }
+
+    .home-content {
+        max-width: 600px;
+        align-self: flex-start;
+    }
+
+    .home-content p {
+        text-align: left;
+    }
+
+    .home-img {
+        right: -50px;
+        margin: 0;
+        transform: rotate(45deg) scale(.7);
+    }
+
+    .home .rhombus2 {
+        display: none;
+    }
+}
+
+@media (max-width: 500px) {
+    .navbar a {
+        font-size: clamp(12px, 3.6vw, 14px);
+    }
+
+    .social-media {
+        width: 120px;
+    }
+
+    .home {
+        padding-top: 130px;
+    }
+
+    .home-content h1 {
+        font-size: 30px;
+    }
+
+    .home-content h3 {
+        font-size: 24px;
+    }
+
+    .home-img {
+        right: -28px;
+        margin: -60px 0;
+        transform: rotate(45deg) scale(.45);
+    }
+}
