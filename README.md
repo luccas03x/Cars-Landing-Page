@@ -14,7 +14,7 @@
 
 ## 📌 Sobre
 
-Essa é uma landing page feita só com HTML e CSS, sem nenhuma linha de JavaScript. Fiz ela em 2024, com base no vídeo [**How To Make A Website Using HTML & CSS**](https://www.youtube.com/watch?v=O6mSoDVnmBY), do canal **Codehal**.
+Essa é uma landing page que fiz em 2024 para estudar animações, só com HTML e CSS, sem nenhuma linha de JavaScript.
 
 A **Carros** é uma empresa fictícia, e os botões e links são só demonstrativos. A página também serve de ponto de partida para outros sites: trocando os textos, a imagem e a cor, dá para apresentar qualquer produto.
 
@@ -44,9 +44,3 @@ A **Carros** é uma empresa fictícia, e os botões e links são só demonstrati
 - Posicionar elementos com `position` e controlar o que fica na frente com `z-index`
 - Alinhar o cabeçalho e o conteúdo com Flexbox
 - Adaptar a página para telas menores com media queries
-
-## 🙏 Créditos
-
-Esse é um projeto de estudo feito com base no [vídeo](https://www.youtube.com/watch?v=O6mSoDVnmBY) do **Codehal** no YouTube, de onde veio o layout.
-
-Os ícones são do [Boxicons](https://boxicons.com/) e a fonte Poppins é do [Google Fonts](https://fonts.google.com/specimen/Poppins).
